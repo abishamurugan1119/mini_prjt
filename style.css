@@ -1,0 +1,401 @@
+body {
+    margin: 0;
+    font-family: "Inter", sans-serif;
+    background: #f2fbf5; 
+    color: #072b1f;
+    line-height: 1.6;
+}
+
+a {
+    color: #0b745e;
+    text-decoration: none;
+}
+
+u {
+    text-decoration: underline;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 24px 80px;
+    background: #fff;
+}
+
+.logo img {
+    width: 140px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+nav a {
+    font-weight: 600;
+    color: #36c270;
+    font-size: 15px;
+}
+
+nav a.active {
+    color: #000;
+    font-weight: 700;
+}
+
+.nav-btn {
+    border-color: #0b745e;
+    color: #0b745e;
+}
+
+.btn {
+    padding: 10px 22px;
+    font-weight: 700;
+    border-radius: 4px;
+    border: 2px solid #36c270;
+    background: transparent;
+    color: #36c270;
+    cursor: pointer;
+}
+
+.btn.fill {
+    background: #36c270;
+    color: #fff;
+}
+
+.btn.fill:hover {
+    opacity: 0.9;
+}
+
+.full-btn {
+    width: 100%;
+    padding: 14px;
+    font-size: 16px;
+}
+
+.hero {
+    text-align: center;
+    margin: 100px auto;
+    max-width: 750px;
+}
+
+.hero h1 {
+    font-size: 56px;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.hero span {
+    color: #36c270;
+}
+
+.hero p {
+    color: #333;
+    font-size: 18px;
+}
+
+.pricing-section {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr 1fr; 
+    gap: 40px;
+    max-width: 1250px;
+    margin: 80px auto;
+    padding: 20px;
+    align-items: start;
+}
+
+
+.pricing-card {
+    background: #fff;
+    padding: 40px;
+    border-radius: 8px; 
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05); 
+}
+
+.basics-card {
+    background: transparent; 
+    box-shadow: none;
+    padding-left: 0; 
+    padding-top: 0;
+}
+
+.basics-title {
+    color: #333;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.basics-card ul {
+    list-style: none; 
+    padding-left: 0;
+    margin-bottom: 50px; 
+}
+
+.basics-card li {
+    padding-left: 0;
+    margin-bottom: 12px;
+    color: #555;
+    font-size: 16px;
+}
+
+.basic-buy {
+    font-size: 16px;
+    color: #555;
+    margin-top: 20px;
+    line-height: 1.5;
+}
+
+.basic-buy a {
+    color: #36c270;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+
+.center-card {
+    position: relative;
+    border: 2px solid #36c270;
+    border-radius: 10px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.12);
+    transform:  scale(1.07);
+     z-index: 10;
+}
+
+.center-card .tag {
+    position: absolute;
+    top: -45px;
+    left: 0;
+    width: 100%;
+    background: #36c270;
+    padding: 14px 0;
+    text-align: center;
+    font-weight: 700;
+    font-size: 13px;
+    color: white;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+
+.center-card h1 {
+    color: #36c270;
+    font-size: 38px; 
+    margin-top: 70px; 
+    margin-bottom: 10px;
+}
+
+.center-card .price {
+    margin-bottom: 30px;
+}
+
+
+.premium-card {
+    border: 1px solid #ddd;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+
+.subtitle {
+    
+    background: #fcfcfc; 
+    padding: 15px 40px;
+    margin: -40px -40px 20px -40px;
+    border-bottom: 1px solid #eee;
+    font-size: 15px;
+    color: #555;
+    text-align: left;
+}
+
+.premium-card h2 {
+    font-size: 28px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+
+.price {
+    font-size: 20px;
+    color: #777;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.feature-title {
+    color: #666;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+
+.center-card ul, .premium-card ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.center-card li, .premium-card li {
+    font-size: 15px;
+    color: #555;
+    margin-bottom: 12px;
+    
+    position: relative;
+    padding-left: 25px;
+}
+
+
+.center-card li::before, .premium-card li::before {
+    content: ''; 
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: #36c270;
+    font-size: 18px;
+    font-weight: 700;
+    
+}
+
+.center-card li strong:first-child, .premium-card li strong:first-child {
+    color: #36c270;
+    font-weight: 700;
+    position: absolute;
+    left: 0;
+    top: 0;
+    font-size: 18px;
+}
+.testimonial {
+    text-align: center;
+    margin: 120px auto;
+    max-width: 800px;
+}
+
+.testimonial img {
+    width: 120px;
+}
+
+blockquote {
+    font-size: 28px;
+    margin: 20px auto;
+    font-style: italic;
+}
+
+.author {
+    color: #36c270;
+    font-weight: 700;
+}
+
+.faq {
+    max-width: 1200px;
+    margin: 120px auto;
+    padding: 20px;
+}
+
+.faq-title {
+    font-size: 42px;
+    font-weight: 800;
+    margin-bottom: 40px;
+    color: #0b1f28;
+}
+
+.faq-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    margin-bottom: 60px;
+}
+
+.qa h4 {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: #0b1f28;
+}
+
+.qa p {
+    font-size: 17px;
+    line-height: 1.7;
+    color: #555;
+}
+
+
+.footer {
+    background: #0d1418;
+    color: white;
+    padding: 60px 100px 40px;
+}
+
+.footer-main {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 50px;
+}
+
+.footer-left {
+    max-width: 350px;
+}
+
+.footer-logo {
+    width: 180px;
+    margin-bottom: 25px;
+}
+
+.footer-btn {
+    background: #1fc36c;
+    border: none;
+    padding: 16px 30px;
+    font-size: 17px;
+    font-weight: 700;
+    border-radius: 4px;
+    color: #0d1418;
+    cursor: pointer;
+}
+
+.footer-btn:hover {
+    opacity: 0.9;
+}
+
+.footer-links {
+    display: flex;
+    gap: 120px;
+}
+
+.footer-links h4 {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.footer-links a {
+    display: block;
+    margin-bottom: 10px;
+    color: #1fc36c;
+    font-size: 17px;
+}
+
+.copy {
+    font-size: 10px;
+    color: #b8b8b8;
+    line-height: 1.7;
+    margin-top: 20px;
+}
+
+
+
+@media (max-width: 1000px) {
+    .pricing-section {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-links {
+        flex-direction: column;
+        gap: 30px;
+        text-align: center;
+    }
+}
+@media (max-width: 900px) {
+    .faq-row {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+  }
